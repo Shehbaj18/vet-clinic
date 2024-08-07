@@ -6,14 +6,16 @@
 ## Group-PX-XX
 
 ## Members
-* Student Name 1 (sXXXXX)
-* Student Name 2 (sXXXXX)
-* Student Name 3 (sXXXXX)
-* Student Name 4 (sXXXXX)
+* Tanisha 1 (sXXXXX)
+* Dev Bakshi 2 (s3954804)
+* Bishr Sheik 3 (sXXXXX)
+* Shehbaj Singh Khakh 4 (sXXXXX)
+* Raksha Saria 5 (sXXXXX)
+* Conor Young 6 (sXXXXX)
 
 ## Records
 
 * Github repository: https://github.com/xxx
-* Github Project Board : https://xxxx
+* Github Project Board : https://github.com/orgs/cosc2299-2024/projects/29/views/1
 
 See [Instructions](INSTRUCTIONS.md)
