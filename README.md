@@ -3,10 +3,10 @@
 
 # Group Information
 
-## Group-PX-XX
+## Group-P5-06
 
 ## Members
-* Tanisha 1 (sXXXXX)
+* Tanisha 1 (s3975655)
 * Dev Bakshi 2 (s3954804)
 * Bishr Sheik 3 (sXXXXX)
 * Shehbaj Singh Khakh 4 (sXXXXX)
