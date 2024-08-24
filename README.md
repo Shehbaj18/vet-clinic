@@ -18,4 +18,9 @@
 * Github repository: https://github.com/xxx
 * Github Project Board : https://github.com/orgs/cosc2299-2024/projects/29/views/1
 
+## Communication Tools
+
+* Online: Microsoft Teams
+* In-person: SEPT Practical Sessions
+
 See [Instructions](INSTRUCTIONS.md)
