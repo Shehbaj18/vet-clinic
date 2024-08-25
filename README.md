@@ -15,7 +15,7 @@
 
 ## Records
 
-* Github repository: https://github.com/xxx
+* Github repository: [https://github.com/xxx](https://github.com/cosc2299-2024/team-project-group-p05-06)
 * Github Project Board : https://github.com/orgs/cosc2299-2024/projects/29
 
 ## Communication Tools
