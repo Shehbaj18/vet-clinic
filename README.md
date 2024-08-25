@@ -8,9 +8,9 @@
 ## Members
 * Tanisha 1 (s3975655)
 * Dev Bakshi 2 (s3954804)
-* Bishr Sheik 3 (sXXXXX)
-* Shehbaj Singh Khakh 4 (sXXXXX)
-* Raksha Saria 5 (sXXXXX)
+* Bishr Sheik 3 (s3967947)
+* Shehbaj Singh Khakh 4 (s3980305)
+* Raksha Saria 5 (s3976755)
 * Conor Young 6 (s3954631)
 
 ## Records
