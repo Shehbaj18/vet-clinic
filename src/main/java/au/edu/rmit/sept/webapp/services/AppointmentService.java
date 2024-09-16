@@ -10,14 +10,14 @@ import java.util.List;
 @Service
 public class AppointmentService {
 
-    @Autowired
-    private AppointmentRepository appointmentRepository;
+    // @Autowired
+    // private AppointmentRepository appointmentRepository;
 
-    public List<Appointment> getAllAppointments() {
-        return appointmentRepository.findAll();
-    }
+    // public List<Appointment> getAllAppointments() {
+    //     return appointmentRepository.findAll();
+    // }
 
-    public void bookAppointment(Appointment appointment) {
-        appointmentRepository.save(appointment);
-    }
+    // public void bookAppointment(Appointment appointment) {
+    //     appointmentRepository.save(appointment);
+    // }
 }

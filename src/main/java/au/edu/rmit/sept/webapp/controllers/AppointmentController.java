@@ -14,15 +14,15 @@ public class AppointmentController {
     @Autowired
     private AppointmentService appointmentService;
 
-    @GetMapping("/appointments")
-    public String getAppointments(Model model) {
-        model.addAttribute("appointments", appointmentService.getAllAppointments());
-        return "appointment"; // Corresponding Thymeleaf view
-    }
+    // @GetMapping("/appointments")
+    // public String getAppointments(Model model) {
+    //     model.addAttribute("appointments", appointmentService.getAllAppointments());
+    //     return "appointment"; // Corresponding Thymeleaf view
+    // }
 
-    @PostMapping("/appointments")
-    public String bookAppointment(Appointment appointment, Model model) {
-        appointmentService.bookAppointment(appointment);
-        return "redirect:/appointments"; // Redirect to view appointments
-    }
+    // @PostMapping("/appointments")
+    // public String bookAppointment(Appointment appointment, Model model) {
+    //     appointmentService.bookAppointment(appointment);
+    //     return "redirect:/appointments"; // Redirect to view appointments
+    // }
 }
