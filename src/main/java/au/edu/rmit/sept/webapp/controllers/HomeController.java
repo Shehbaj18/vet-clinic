@@ -6,9 +6,11 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 @Controller
 public class HomeController {
+
     @GetMapping("/")
     public String homePage(Model model) {
         model.addAttribute("message", "Welcome to VetCare!");
-        return "home"; // Thymeleaf template for home page (home.html)
+        return "home"; // Refers to the Thymeleaf template home.html
     }
 }
+
